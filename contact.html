@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim | Hasan Yıldız</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Hasan Yıldız</a>
+        <button class="btn-small" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+          Menü
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html" aria-current="page">İletişim</a></li>
+        </ul>
+        <button class="btn-small" id="theme-toggle" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>İletişim</h1>
+      <p class="lead">
+        Staj, proje veya soru için formu doldurabilirsiniz. Tüm alanlar zorunludur.
+      </p>
+      <form id="contact-form" class="box" novalidate>
+        <div class="field">
+          <label for="name">Ad soyad</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+            aria-describedby="name-error"
+          />
+          <small class="error" id="name-error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="email">E-posta</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-error"
+          />
+          <small class="error" id="email-error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="subject">Konu</label>
+          <input
+            id="subject"
+            name="subject"
+            type="text"
+            required
+            aria-describedby="subject-error"
+          />
+          <small class="error" id="subject-error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="message">Mesaj</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            maxlength="500"
+            required
+            aria-describedby="message-error"
+          ></textarea>
+          <span id="counter">0 / 500</span>
+          <small class="error" id="message-error" aria-live="polite"></small>
+        </div>
+        <button class="btn" type="submit">Mesajı gönder</button>
+        <p id="form-status" role="status"></p>
+      </form>
+      <p>E-posta: <a href="mailto:h11048328@gmail.com">h11048328@gmail.com</a></p>
+    </main>
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Hasan Yıldız</div>
+    </footer>
+  </body>
+</html>

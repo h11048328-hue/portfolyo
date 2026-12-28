@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ana Sayfa | Hasan Yıldız</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Hasan Yıldız</a>
+        <button class="btn-small" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+          Menü
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="btn-small" id="theme-toggle" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="hero" id="ana">
+        <div>
+          <h1>Merhaba, ben Hasan Yıldız.</h1>
+          <p
+            id="typed"
+            class="typed"
+            data-words="HTML ile yapıyı kuruyorum.|CSS ile düzeni tasarlıyorum.|JavaScript ile etkileşim ekliyorum."
+          >
+            HTML, CSS ve JavaScript öğreniyorum.
+          </p>
+          <p>
+            Batman Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Sade, hızlı ve her ekranda
+            rahat kullanılan web siteleri yapmayı hedefliyorum.
+          </p>
+          <a class="btn" href="projects.html">Projelerimi gör</a>
+          <a class="btn btn-outline" href="contact.html">Bana yazın</a>
+        </div>
+        <img class="avatar" src="images/profil.svg" alt="Profil illüstrasyonu" />
+      </section>
+
+      <section>
+        <h2>Neyle ilgileniyorum?</h2>
+        <div class="grid">
+          <article class="box">
+            <img src="images/yazmak.svg" alt="Kâğıt ve kalem çizimi" />
+            <h3>Yazmak</h3>
+            <p>Senaryo yazarak hikâye, karakter ve sahne kurgusu üzerinde çalışıyorum.</p>
+          </article>
+          <article class="box">
+            <img src="images/tarih.svg" alt="Antik sütunlu yapı çizimi" />
+            <h3>Tarih</h3>
+            <p>Geçmişteki olayları, nedenlerini ve sonuçlarını araştırmayı seviyorum.</p>
+          </article>
+          <article class="box">
+            <img src="images/komplo.svg" alt="İplerle bağlı notlar ve soru işareti çizimi" />
+            <h3>Komplo teorileri</h3>
+            <p>İddiaların nasıl ortaya çıktığını ve neden yayıldığını sorgulamak ilgimi çekiyor.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="hakkimda">
+        <h2>Hakkımda</h2>
+        <p class="lead">
+          Ben Hasan Yıldız, Batman Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Yazılım
+          geliştirme yolculuğuma web teknolojileriyle başladım; senaryo yazımı, tarih ve araştırma
+          da günlük hayatımda önemli bir yer tutuyor.
+        </p>
+        <h3>Eğitim</h3>
+        <ol class="timeline">
+          <li>
+            <h4>Bilgisayar Mühendisliği, Batman Üniversitesi</h4>
+            <p><strong>2026 - devam ediyor.</strong></p>
+          </li>
+          <li>
+            <h4>Özel Amaç Koleji</h4>
+            <p>Lise eğitimi.</p>
+          </li>
+        </ol>
+        <h3>Diller</h3>
+        <ul class="tags">
+          <li>Türkçe (ana dil)</li>
+          <li>Kürtçe (kısmen)</li>
+          <li>İngilizce (A1)</li>
+        </ul>
+        <p><a href="about.html">Özgeçmiş detaylarını gör</a></p>
+      </section>
+
+      <section id="projeler">
+        <h2>Öne Çıkan Projeler</h2>
+        <p class="lead">Üzerinde çalıştığım ve yapmayı planladığım işlerden seçkiler.</p>
+        <div class="grid">
+          <article class="card" data-category="design">
+            <div class="card-image">
+              <img src="images/gorev.svg" alt="Senaryo Yazımı için temsili çizim" />
+            </div>
+            <div class="card-body">
+              <h3>Senaryo Yazımı</h3>
+              <p>Hikâye, karakter ve sahne kurgusu odaklı profesyonel senaryo çalışması.</p>
+              <p class="details hidden">
+                Sahne akışı, diyalog ritmi ve karakter motivasyonları üzerinde düzenli olarak
+                çalışarak yaratıcı yazarlık becerimi geliştiriyorum.
+              </p>
+              <ul class="tags">
+                <li>Senaryo</li>
+                <li>Yazı</li>
+              </ul>
+              <button class="btn-small details-toggle" aria-expanded="false">
+                Ayrıntıları göster
+              </button>
+            </div>
+          </article>
+          <article class="card" data-category="app">
+            <div class="card-image">
+              <img src="images/hava.svg" alt="Kişisel Portfolyo Sitesi için temsili çizim" />
+            </div>
+            <div class="card-body">
+              <h3>Kişisel Portfolyo Sitesi</h3>
+              <p>
+                Saf HTML5, CSS3 ve JavaScript ile hazırlanmış dört sayfalık, duyarlı portfolyo
+                sitesi.
+              </p>
+              <p class="details hidden">
+                Ortak gezinme çubuğu, koyu/açık tema tercihi, proje filtreleme ve iletişim formu
+                doğrulaması içerir.
+              </p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <button class="btn-small details-toggle" aria-expanded="false">
+                Ayrıntıları göster
+              </button>
+            </div>
+          </article>
+          <article class="card" data-category="app">
+            <div class="card-image">
+              <img src="images/kafe.svg" alt="Açık Dünya Oyunu (planlanan) için temsili çizim" />
+            </div>
+            <div class="card-body">
+              <h3>Açık Dünya Oyunu (Planlanan)</h3>
+              <p>
+                Senaryo yazma tutkumu oyun geliştirmeyle birleştirmeyi amaçladığım uzun vadeli oyun
+                projesi.
+              </p>
+              <p class="details hidden">
+                Şu an fikir ve dünya tasarımı aşamasında. Ana hikâye, yan görevler ve keşif odaklı
+                bir oynanış planlanıyor.
+              </p>
+              <ul class="tags">
+                <li>Oyun</li>
+                <li>Fikir aşamasında</li>
+              </ul>
+              <button class="btn-small details-toggle" aria-expanded="false">
+                Ayrıntıları göster
+              </button>
+            </div>
+          </article>
+        </div>
+        <p><a href="projects.html">Tüm projeleri ve filtreleri aç</a></p>
+      </section>
+
+      <section id="iletisim">
+        <h2>İletişim</h2>
+        <p class="lead">
+          Staj, proje veya sorularınız için bana
+          <a href="contact.html">iletişim sayfasındaki formdan</a> ya da doğrudan e-posta ile
+          ulaşabilirsiniz.
+        </p>
+        <p>E-posta: <a href="mailto:h11048328@gmail.com">h11048328@gmail.com</a></p>
+        <a class="btn" href="contact.html">İletişim formuna git</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Hasan Yıldız</div>
+    </footer>
+  </body>
+</html>

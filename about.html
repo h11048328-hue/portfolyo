@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hakkımda | Hasan Yıldız</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Hasan Yıldız</a>
+        <button class="btn-small" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+          Menü
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html" aria-current="page">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="btn-small" id="theme-toggle" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <section>
+        <h1>Hakkımda</h1>
+        <p class="lead">
+          Ben Hasan Yıldız, Batman Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Sade, hızlı ve
+          her ekranda rahat kullanılan web siteleri geliştirmeyi hedefliyorum.
+        </p>
+        <p>
+          Mühendislik eğitimimin yanında senaryo yazımıyla ilgileniyorum; tarih okumak ve farklı
+          iddiâları kaynaklarıyla sorgulamak bana hem hikâye kurgusu hem de analitik düşünme
+          konusunda katkı sağlıyor. Uzun vadede yazılım geliştirme becerilerimi yaratıcı yazarlıkla
+          birleştirerek etkileşimli projeler ve oyunlar üretmek istiyorum.
+        </p>
+      </section>
+
+      <section>
+        <h2>Eğitim</h2>
+        <ol class="timeline">
+          <li>
+            <h3>Bilgisayar Mühendisliği, Batman Üniversitesi</h3>
+            <p><strong>2026 - devam ediyor.</strong></p>
+            <p>Lisans düzeyinde bilgisayar bilimleri, algoritma ve web geliştirme temelleri.</p>
+          </li>
+          <li>
+            <h3>Özel Amaç Koleji</h3>
+            <p>Lise eğitimi.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Yetenekler ve Araçlar</h2>
+        <div class="grid">
+          <article class="box">
+            <h3>Web Temelleri</h3>
+            <ul class="tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Duyarlı Tasarım</li>
+            </ul>
+          </article>
+          <article class="box">
+            <h3>Geliştirme Araçları</h3>
+            <ul class="tags">
+              <li>Visual Studio Code</li>
+              <li>Live Server</li>
+              <li>Prettier</li>
+            </ul>
+          </article>
+          <article class="box">
+            <h3>Diller</h3>
+            <ul class="tags">
+              <li>Türkçe (ana dil)</li>
+              <li>Kürtçe (kısmen)</li>
+              <li>İngilizce (A1)</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>İlgi alanları</h2>
+        <div class="grid">
+          <article class="box">
+            <img src="images/yazmak.svg" alt="Kâğıt ve kalem çizimi" />
+            <h3>Yazmak</h3>
+            <p>Senaryo yazarak hikâye, karakter ve sahne kurmayı deniyorum.</p>
+          </article>
+          <article class="box">
+            <img src="images/tarih.svg" alt="Antik sütunlu yapı çizimi" />
+            <h3>Tarih</h3>
+            <p>Geçmişteki olayları, nedenlerini ve bugüne etkilerini öğrenmeyi seviyorum.</p>
+          </article>
+          <article class="box">
+            <img src="images/komplo.svg" alt="İplerle bağlı notlar ve soru işareti çizimi" />
+            <h3>Komplo teorileri</h3>
+            <p>İddiaları kaynaklarıyla sorgulamak ve yayılma biçimlerini incelemek ilgimi çekiyor.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Hasan Yıldız</div>
+    </footer>
+  </body>
+</html>

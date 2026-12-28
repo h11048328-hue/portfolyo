@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projelerim | Hasan Yıldız</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Hasan Yıldız</a>
+        <button class="btn-small" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+          Menü
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html" aria-current="page">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="btn-small" id="theme-toggle" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Projelerim</h1>
+      <p class="lead">
+        Üzerinde çalıştığım ve yapmayı planladığım işler. Kategori düğmeleriyle filtreleyebilir,
+        kartların üzerine gelerek efektleri görebilir ve ayrıntıları açabilirsiniz.
+      </p>
+      <div class="filters">
+        <button class="btn-small active" data-filter="all" aria-pressed="true">Tümü</button>
+        <button class="btn-small" data-filter="app" aria-pressed="false">Yazılım</button>
+        <button class="btn-small" data-filter="design" aria-pressed="false">Yazı</button>
+      </div>
+      <div class="grid">
+        <article class="card" data-category="design">
+          <div class="card-image">
+            <img src="images/gorev.svg" alt="Senaryo Yazımı için temsili çizim" />
+          </div>
+          <div class="card-body">
+            <h2>Senaryo Yazımı</h2>
+            <p>
+              Profesyonel düzeyde yürüttüğüm senaryo çalışması. Hikâye çatısı, karakter gelişimi ve
+              sahne akışı üzerine yoğunlaşıyorum.
+            </p>
+            <div class="details hidden">
+              <p>
+                <strong>Durum:</strong> Aktif çalışma. Diyalog ritmi, dramatik yapı ve görsel
+                anlatım üzerine düzenli taslaklar hazırlıyorum.
+              </p>
+              <p>
+                <strong>Kazanım:</strong> Kurgu planlama ve hedef kitleye uygun anlatım dili
+                geliştirme.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>Senaryo</li>
+              <li>Hikâye Kurgusu</li>
+              <li>Yazı</li>
+            </ul>
+            <button class="btn-small details-toggle" aria-expanded="false">
+              Ayrıntıları göster
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-category="app">
+          <div class="card-image">
+            <img src="images/hava.svg" alt="Kişisel Portfolyo Sitesi için temsili çizim" />
+          </div>
+          <div class="card-body">
+            <h2>Kişisel Portfolyo Sitesi</h2>
+            <p>
+              Hazır şablon veya çerçeve kullanmadan saf HTML5, CSS3 ve JavaScript ile oluşturduğum
+              dört sayfalık kişisel web sitesi.
+            </p>
+            <div class="details hidden">
+              <p>
+                <strong>Özellikler:</strong> Ortak gezinme çubuğu, duyarlı mobil menü,
+                tarayıcıda saklanan koyu/açık tema, kategori filtreleme, daktilo efekti ve
+                JavaScript iletişim formu doğrulaması.
+              </p>
+              <p>
+                <strong>Araçlar:</strong> Visual Studio Code, Live Server ve Prettier ile
+                düzenlendi.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <button class="btn-small details-toggle" aria-expanded="false">
+              Ayrıntıları göster
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-category="app">
+          <div class="card-image">
+            <img src="images/kafe.svg" alt="Açık Dünya Oyunu (planlanan) için temsili çizim" />
+          </div>
+          <div class="card-body">
+            <h2>Açık Dünya Oyunu (Planlanan)</h2>
+            <p>
+              İleride bilgisayarda oynanabilen, keşif ve hikâye odaklı bir açık dünya oyunu
+              geliştirmeyi planlıyorum.
+            </p>
+            <div class="details hidden">
+              <p>
+                <strong>Durum:</strong> Fikir ve tasarım aşamasında. Senaryo yazma ilgimi yazılım
+                ve oyun geliştirme becerilerimle birleştirmeyi hedefliyorum.
+              </p>
+              <p>
+                <strong>Planlanan içerik:</strong> Ana hikâye hattı, yan görevler ve etkileşimli
+                karakter diyalogları.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>Oyun</li>
+              <li>Senaryo</li>
+              <li>Fikir aşamasında</li>
+            </ul>
+            <button class="btn-small details-toggle" aria-expanded="false">
+              Ayrıntıları göster
+            </button>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Hasan Yıldız</div>
+    </footer>
+  </body>
+</html>
